@@ -1,0 +1,83 @@
+# Hospital Management System – User Stories
+
+This document contains the key user stories for the Hospital Management System (HMS), structured for Agile development.
+
+---
+
+## 1. Patient Registration
+- **As a** patient  
+- **I want** to register myself in the hospital system  
+- **So that** I can get an ID and access hospital services  
+
+---
+
+## 2. Appointment Booking
+- **As a** patient  
+- **I want** to book an appointment with a doctor  
+- **So that** I can see the doctor without waiting in long queues  
+
+---
+
+## 3. Doctor Availability
+- **As a** doctor  
+- **I want** to set my available slots  
+- **So that** patients can book appointments according to my schedule  
+
+---
+
+## 4. Medical Records Management
+- **As a** patient  
+- **I want** to view my medical history, prescriptions, and lab reports  
+- **So that** I can track my health over time  
+
+- **As a** doctor  
+- **I want** to update patient medical records  
+- **So that** all health information is accurate and up-to-date  
+
+---
+
+## 5. Billing and Payments
+- **As a** patient  
+- **I want** to view and pay my hospital bills online  
+- **So that** I can settle payments conveniently  
+
+- **As an** admin  
+- **I want** to generate bills for patients automatically  
+- **So that** billing errors are minimized  
+
+---
+
+## 6. Lab Test Management
+- **As a** lab technician  
+- **I want** to enter test results in the system  
+- **So that** doctors and patients can access them quickly  
+
+---
+
+## 7. Inventory Management
+- **As an** admin  
+- **I want** to track the stock of medicines and medical equipment  
+- **So that** the hospital does not run out of essential supplies  
+
+---
+
+## 8. Emergency Handling
+- **As an** emergency staff member  
+- **I want** to mark critical patients and prioritize them  
+- **So that** urgent cases get immediate attention  
+
+---
+
+## 9. Notifications
+- **As a** patient  
+- **I want** to receive notifications for appointments and test results  
+- **So that** I don’t miss important updates  
+
+---
+
+## 10. Staff Management
+- **As an** admin  
+- **I want** to manage hospital staff details  
+- **So that** schedules and roles are organized efficiently  
+
+---
